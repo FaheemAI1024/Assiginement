@@ -1,0 +1,97 @@
+/* h1{
+    border: mediumorchid 2px solid;
+    border-color: red;
+    border-width: 2px;
+    border-style: solid;
+    
+    border-left-color: yellowgreen;
+    border-right-color: aqua;
+    border-bottom-color: yellow;
+    border-top-color: black;
+    border-style: double;
+    border-width: 4px;
+    padding: 10px 20px 50px 5px; /*1st is right and 2nd value is consider as left*/ 
+    
+    /* padding-top: 10px;
+    padding-left: 5px;
+    padding-bottom: 50px;
+    padding-right: 20px; */
+
+}
+
+h2{
+    border: khaki 4px solid;
+    margin: 20px;
+    display: inline-block;
+} */
+
+/* display pproperties  */
+/* 
+Inline Elements 
+
+Block Elements */
+
+/* .color {
+    color: gold;
+}
+
+#color{
+ color: #e3ac38;   
+} */
+
+/* .container{ height: 400px;
+width: 600px;
+border: 2px solid black;
+background: linear-gradient((#e3ac38, #ca4532));
+}
+ 
+.Upper{
+
+    background-color: #e3ac38;
+    height: 200px;
+    width: 600px;
+} 
+
+.lower{
+    background-color: #ca4532;
+    height: 200px;
+    width: 600px;
+} */
+
+.container{ height: 400px;
+width: 600px;
+border: 2px solid black;
+background: linear-gradient((#e3ac38, #ca4532));}
+
+.Upper {
+  background-color: #e3ac38;
+  height: 100%;
+  width: 100%;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.lower {
+  background-color: #ca4532;
+  height: 100%;
+  width: 100%;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.diagonal-icon {
+  position: absolute;
+  top: 50%;   /* vertical center */
+  left: 50%;  /* horizontal center */
+  transform: translate(-50%, -50%); /* perfect center */
+  z-index: 2; /* keeps icon above background */
+}
+
+.diagonal-icon img {
+  width: 280px;   /* adjust size as needed */
+  height: 250px;
+}
